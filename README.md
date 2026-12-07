@@ -1,12 +1,12 @@
 # JavaScript Journey 🚀
 
-My path from beginner to a programming job. Started with simple code lessons with AI (it built the lessons and explained things, I wrote the code) untill it got unproductive and I began my first project - a simple doctor's website. 
+My path from beginner to a programming job. Started with simple code lessons with AI (it built the lessons and explained things, I wrote the code) until it got unproductive and I began my first project - a simple doctor's website. 
 
 ## The Goal
 A remote junior front-end / full-stack developer job.
 
 ## The Commitment
-**1 hour+ every day.** Consistency beats intensity. So far I have pushed it to 3h a day.
+**1 hour+ every day.** Consistency beats intensity. So far I have pushed it to 4h a day.
 
 ---
 
@@ -31,8 +31,8 @@ A remote junior front-end / full-stack developer job.
 ## The Roadmap
 
 - [x] **Phase 1 — Web fundamentals** (~6–8 weeks): HTML, CSS, JavaScript basics.
-- [ ] **Phase 2 — JavaScript in depth + small projects**.
-   - [ ] Doctor's website.
+- [x] **Phase 2 — JavaScript in depth + small projects**.
+   - [x] Doctor's website.
 - [ ] **Phase 3 — React**.
 - [ ] **Phase 4 — Backend (Node + database) + one full-stack CRUD app**.
 - [ ] **Phase 5 — Portfolio + job hunt** (woven throughout, intensifying at the end).
